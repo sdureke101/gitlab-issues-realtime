@@ -1,0 +1,27 @@
+{
+  "name": "gitlab-issues-realtime",
+  "version": "1.0.0",
+  "description": "GitLab issues live view with webhooks and websockets",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdureke101/gitlab-issues-realtime.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "nodemon": "^3.1.14"
+  }
+}
